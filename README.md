@@ -62,3 +62,4 @@ Set the crossover by ear before opening any gain reduction, and leave it there. 
 2CAudio B2 is a product of 2CAudio. Windows is a trademark of Microsoft Corporation. All product names mentioned are the property of their respective owners. This page is an independent user account and is not affiliated with or endorsed by 2CAudio.
 
 <!-- m:d4503c5284 -->
+
